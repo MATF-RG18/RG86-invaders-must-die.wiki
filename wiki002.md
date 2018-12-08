@@ -6,3 +6,4 @@ Uradjeno:
 * ubaciti dodatne objekte
 * izgradnja zidova na mapi
 * pravilna rotacija karaktera u zavisnosti od pravca u kom se krece
+* eventualno bolje dokumentacija koda 
