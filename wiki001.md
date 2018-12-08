@@ -4,6 +4,6 @@ Uradjeno:
 -Kretanje glavnog karaktera
 
 #TODO:
--unaprediti strukturu programa(razbiti na biblioteke)
--definisati gradjevine 
--omoguciti izgradnju istih na mapi
+* unaprediti strukturu programa(razbiti na biblioteke)
+* definisati gradjevine 
+* -omoguciti izgradnju istih na mapi
