@@ -1,7 +1,7 @@
 Uradjeno:
--Postavljeno inicijalno stanje projekta
--Inicijalizovana mapa
--Kretanje glavnog karaktera
+* Postavljeno inicijalno stanje projekta
+* Inicijalizovana mapa
+* Kretanje glavnog karaktera
 
 #TODO:
 * unaprediti strukturu programa(razbiti na biblioteke)
