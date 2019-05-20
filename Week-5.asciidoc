@@ -1,0 +1,7 @@
+Uradjeno:
+-Popravljeni bug-ovi
+-Glavna funkcionalnost same igre je upotpunjena
+
+
+#TODO:
+-poboljsati sam izgled nekih elemenata (napadaca, menija...)
